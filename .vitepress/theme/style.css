@@ -1,0 +1,29 @@
+/* 字符图要求汉字恰好占两个英文字符宽，否则框线会错位 */
+@font-face {
+  font-family: 'Link Mono';
+  src: url('/fonts/link-mono.woff2') format('woff2');
+  font-display: swap;
+}
+:root {
+  --vp-c-brand-1: #0b6478; --vp-c-brand-2: #095465; --vp-c-brand-3: #0d7288;
+  --vp-c-brand-soft: rgba(13, 114, 136, .12);
+  --vp-font-family-base: 'PingFang SC', 'HarmonyOS Sans SC', 'MiSans', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif;
+  --vp-font-family-mono: 'Link Mono', ui-monospace, Menlo, Consolas, monospace;
+}
+.dark {
+  --vp-c-brand-1: #6cc5d8; --vp-c-brand-2: #0d7288; --vp-c-brand-3: #0b6478;
+  --vp-c-brand-soft: rgba(108, 197, 216, .16);
+}
+.vp-doc p, .vp-doc li { line-height: 1.9; }
+.vp-doc h1 { line-height: 1.4; }
+.vp-doc div[class*='language-'] code { line-height: 1.35; }
+.vp-doc img { display: block; margin: 24px auto 8px; border-radius: 6px; }
+.dark .vp-doc img { background: #fff; padding: 8px; }
+/* 图题、表题用斜体标记，中文斜体难读，改为小号正体 */
+.vp-doc p > em:only-child { font-style: normal; font-size: 14px; color: var(--vp-c-text-2); }
+.vp-doc blockquote { border-left: 3px solid var(--vp-c-brand-3); }
+.vp-doc blockquote > p { color: var(--vp-c-text-1); font-size: 16px; line-height: 1.85; }
+.vp-doc td { font-variant-numeric: tabular-nums; }
+.unreleased { color: var(--vp-c-text-3); }
+.unreleased small { margin-left: 8px; font-size: 12px; }
+@media print { .VPNav, .VPLocalNav, .VPSidebar, .VPDocFooter, .VPDocAside { display: none !important; } }

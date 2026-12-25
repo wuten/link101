@@ -1,0 +1,34 @@
+{
+  "_comment": "《链路101》第 7 章：教学机“启航-1”的链路参数。复制本文件改成你自己的系统即可。",
+  "distance_km": 5,
+  "margin_profiles": {
+    "open": {
+      "_label": "开阔视距",
+      "fading_db": 6,
+      "pattern_attitude_db": 3,
+      "polarization_db": 1,
+      "noise_rise_db": 2
+    },
+    "complex": {
+      "_label": "城市/部分遮挡",
+      "fading_db": 15,
+      "pattern_attitude_db": 3,
+      "polarization_db": 2,
+      "noise_rise_db": 5
+    }
+  },
+  "links": [
+    {"name": "遥控上行 840 MHz", "f_mhz": 840, "tx_dbm": 27, "tx_loss_db": 1, "tx_gain_dbi": 3,
+     "rx_gain_dbi": 2, "rx_loss_db": 1, "bw_hz": 100e3, "nf_db": 4, "snr_db": 10},
+    {"name": "遥测下行 840 MHz", "f_mhz": 840, "tx_dbm": 20, "tx_loss_db": 1, "tx_gain_dbi": 2,
+     "rx_gain_dbi": 3, "rx_loss_db": 1, "bw_hz": 100e3, "nf_db": 4, "snr_db": 10},
+    {"name": "图传 2.4 GHz 低码率", "f_mhz": 2400, "tx_dbm": 23, "tx_loss_db": 1.5, "tx_gain_dbi": 2,
+     "rx_gain_dbi": 10, "rx_loss_db": 1.5, "bw_hz": 10e6, "nf_db": 6, "snr_db": 8},
+    {"name": "图传 2.4 GHz 高码率", "f_mhz": 2400, "tx_dbm": 23, "tx_loss_db": 1.5, "tx_gain_dbi": 2,
+     "rx_gain_dbi": 10, "rx_loss_db": 1.5, "bw_hz": 10e6, "nf_db": 6, "snr_db": 23},
+    {"name": "图传 5.8 GHz 低码率", "f_mhz": 5800, "tx_dbm": 23, "tx_loss_db": 1.5, "tx_gain_dbi": 2,
+     "rx_gain_dbi": 10, "rx_loss_db": 1.5, "bw_hz": 10e6, "nf_db": 6, "snr_db": 8},
+    {"name": "图传 5.8 GHz 高码率", "f_mhz": 5800, "tx_dbm": 23, "tx_loss_db": 1.5, "tx_gain_dbi": 2,
+     "rx_gain_dbi": 10, "rx_loss_db": 1.5, "bw_hz": 10e6, "nf_db": 6, "snr_db": 23}
+  ]
+}
