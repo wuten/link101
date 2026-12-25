@@ -165,7 +165,7 @@ def chapters():
 
 
 def build_c(check_only=False):
-    out = ["# 附录 C 速算法则汇总", "",
+    out = ["# 附录 C 全书速算法则汇总", "",
            "> 本附录由 `code/appendix/make_appendix.py` 从正文自动抽取，正文修改后重新运行即可同步。"
            "每条法则后的说明是正文的原话；用法和适用条件请回到对应章节。", "",
            "速算法则是“够用的近似”，用来快速判断量级、发现异常和检查计算结果。"
@@ -188,7 +188,7 @@ def build_c(check_only=False):
             out.append(f"- **{rid} {head}**" + (f" {body}" if body else ""))
         out.append("")
         total += len(rules)
-    out.insert(4, f"目前收录已发布章节的 {total} 条，随连载更新。")
+    out.insert(4, f"全书共 {total} 条。")
     out.insert(5, "")
     if check_only:
         return None, problems, total

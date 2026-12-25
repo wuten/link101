@@ -1,0 +1,17 @@
+{
+  "_comment": "《链路101》第 17 章：“启航-1”合规版（第 17 章起使用）。合成示意参数，非真实产品；CMIIT ID 为占位符。",
+  "name": "启航-1 合规版（2.4 GHz 遥控 + 5.8 GHz 图传）",
+  "airframe": {"empty_kg": 3.2, "mtow_kg": 4.5, "vmax_kmh": 54, "max_agl_m": 300,
+               "radio_micro_power": false, "uses_cellular": true, "commercial": false},
+  "transmitters": [
+    {"name": "遥控上行（地面端）", "dir": "up", "mode": "fhss", "f_min_mhz": 2403.0, "f_max_mhz": 2473.2,
+     "bw_hz": 1e5, "tx_dbm": 17, "loss_db": 1, "gain_dbi": 3, "ppm": 10, "cmiit": "示例-XXXXDJXXXX"},
+    {"name": "遥测下行（机载端）", "dir": "down", "mode": "fhss", "f_min_mhz": 2403.0, "f_max_mhz": 2473.2,
+     "bw_hz": 1e5, "tx_dbm": 19, "loss_db": 1, "gain_dbi": 2, "ppm": 10, "cmiit": "示例-XXXXDJXXXX"},
+    {"name": "图传 5.8 GHz（机载端）", "dir": "down", "mode": "ofdm", "f_min_mhz": 5735, "f_max_mhz": 5815,
+     "bw_hz": 1e7, "tx_dbm": 23, "loss_db": 1.5, "gain_dbi": 2, "ppm": 20, "cmiit": "示例-XXXXDJXXXX"},
+    {"name": "图传 1.4 GHz（可选扩展，机载端，需执照）", "dir": "down", "mode": "ofdm", "f_min_mhz": 1441,
+     "f_max_mhz": 1441, "bw_hz": 4e6, "tx_dbm": 30, "loss_db": 1.5, "gain_dbi": 2, "ppm": 20,
+     "cmiit": "示例-XXXXDJXXXX"}
+  ]
+}

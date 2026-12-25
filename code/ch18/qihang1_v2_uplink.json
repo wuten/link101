@@ -1,0 +1,12 @@
+{
+  "_comment": "《链路101》第 18 章：“启航-1”合规版遥控上行参数（第 17 章表 17-4）。改成你自己的系统即可。",
+  "f_mhz": 2440,
+  "eirp_dbm": 20,
+  "rx_gain_dbi": 2,
+  "rx_loss_db": 1,
+  "noise_floor_dbm": -120,
+  "snr_min_db": 10,
+  "sensitivity_dbm": -110,
+  "failsafe_s": 1.0,
+  "station_h_m": 2
+}

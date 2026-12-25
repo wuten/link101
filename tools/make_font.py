@@ -12,7 +12,7 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.pens.boundsPen import BoundsPen
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-HALF = "▲▼◀▶●←→⌒"
+HALF = "▲▼◀▶●←→↑⌒■▒⋮▁"
 files = [f for f in glob.glob(ROOT + "/**/*.md", recursive=True) if "node_modules" not in f] + sys.argv[2:]
 chars = set(map(chr, range(32, 127))) | {c for f in files for c in open(f, encoding="utf-8").read() if ord(c) > 126}
 font = TTFont(sys.argv[1])

@@ -1,0 +1,16 @@
+{
+  "_comment": "《链路101》第 17 章：“启航-1”原方案（第 1～16 章使用）。合成示意参数，非真实产品。",
+  "name": "启航-1 原方案（840 MHz 遥控）",
+  "airframe": {"empty_kg": 3.2, "mtow_kg": 4.5, "vmax_kmh": 54, "max_agl_m": 300,
+               "radio_micro_power": false, "uses_cellular": true, "commercial": false},
+  "transmitters": [
+    {"name": "遥控上行（地面端）", "dir": "up", "mode": "fhss", "f_min_mhz": 840.6, "f_max_mhz": 844.9,
+     "bw_hz": 1e5, "tx_dbm": 27, "loss_db": 1, "gain_dbi": 3, "ppm": 10, "cmiit": ""},
+    {"name": "遥测下行（机载端）", "dir": "down", "mode": "fhss", "f_min_mhz": 840.6, "f_max_mhz": 844.9,
+     "bw_hz": 1e5, "tx_dbm": 20, "loss_db": 1, "gain_dbi": 2, "ppm": 10, "cmiit": ""},
+    {"name": "图传 2.4 GHz（机载端）", "dir": "down", "mode": "ofdm", "f_min_mhz": 2412, "f_max_mhz": 2472,
+     "bw_hz": 1e7, "tx_dbm": 23, "loss_db": 1.5, "gain_dbi": 2, "ppm": 20, "cmiit": ""},
+    {"name": "图传 5.8 GHz（机载端）", "dir": "down", "mode": "ofdm", "f_min_mhz": 5745, "f_max_mhz": 5825,
+     "bw_hz": 1e7, "tx_dbm": 23, "loss_db": 1.5, "gain_dbi": 2, "ppm": 20, "cmiit": ""}
+  ]
+}

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><title>毫秒计时器</title>
+<style>body{margin:0;background:#000;color:#fff;font-family:monospace;display:flex;
+height:100vh;align-items:center;justify-content:center;flex-direction:column}
+#t{font-size:18vw;letter-spacing:.05em}#hint{font-size:2vw;color:#888}</style></head>
+<body><div id="t">0000.000</div>
+<div id="hint">《链路101》第 15 章 · 显示器刷新率越高，读数越准（60 Hz 时分辨率约 17 ms）</div>
+<script>
+const t0 = performance.now(), el = document.getElementById('t');
+function f(){ const s = (performance.now() - t0) / 1000; el.textContent = s.toFixed(3).padStart(8,'0');
+requestAnimationFrame(f);} f();
+</script></body></html>

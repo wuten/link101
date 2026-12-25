@@ -9,7 +9,7 @@
    ```bash
    git init -b main
    git add .
-   git commit -m "链路 101：第 1～7 章与附录"
+   git commit -m "链路 101：全书 18 章与附录"
    git remote add origin https://github.com/wuten/link101.git
    git push -u origin main
    ```
@@ -20,14 +20,11 @@
 
 需要 Node.js 18 以上：`npm install`，然后 `npm run dev`。
 
-## 发布新的一章（以第 8 章为例）
+## 修改书稿
 
-1. 复制 `part4/README.md`、`part4/ch08.md`、`assets/ch08/`、`code/ch08/` 到本仓库相同位置。
-2. 运行 `python3 code/appendix/make_appendix.py`，附录 C 会加入新章的法则。
-3. 修改 `README.md` 开头的“目前已发布……”一句。
-4. 提交并推送。侧栏和首页目录会自动把“待发布”换成链接，不用改配置。
-
-推送前先看 `git status`，确认没有带上还不想公开的章节。公开仓库的历史是可以翻查的，删掉文件并不能撤回。
+1. 改完正文后运行 `python3 code/appendix/make_appendix.py`，同步附录 A、C。
+2. 运行 `python3 tools/check_refs.py`，应显示“问题 0 处”。
+3. `git add .`、`git commit`、`git push`，几分钟后网站自动更新。
 
 ## 换署名或域名
 
